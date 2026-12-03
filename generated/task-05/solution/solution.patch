@@ -1,0 +1,59 @@
+diff --git a/packages/zod/src/v4/classic/diff-objects.ts b/packages/zod/src/v4/classic/diff-objects.ts
+new file mode 100644
+index 00000000..f4353337
+--- /dev/null
++++ b/packages/zod/src/v4/classic/diff-objects.ts
+@@ -0,0 +1,44 @@
++import type * as core from "../core/index.js";
++import { parse } from "./parse.js";
++
++export interface ObjectDiffResult {
++  added: Record<string, unknown>;
++  removed: Record<string, unknown>;
++  changed: Record<string, { from: unknown; to: unknown }>;
++  equal: boolean;
++}
++
++export function diffObjects<T extends core.$ZodType>(
++  schema: T,
++  beforeInput: Record<string, unknown>,
++  afterInput: Record<string, unknown>
++): ObjectDiffResult {
++  const before = parse(schema, beforeInput) as Record<string, unknown>;
++  const after = parse(schema, afterInput) as Record<string, unknown>;
++
++  const added: Record<string, unknown> = {};
++  const removed: Record<string, unknown> = {};
++  const changed: Record<string, { from: unknown; to: unknown }> = {};
++
++  const keys = new Set([...Object.keys(before), ...Object.keys(after)]);
++  for (const key of keys) {
++    const inBefore = Object.prototype.hasOwnProperty.call(before, key) && before[key] !== undefined;
++    const inAfter = Object.prototype.hasOwnProperty.call(after, key) && after[key] !== undefined;
++    if (!inBefore && inAfter) {
++      added[key] = after[key];
++    } else if (inBefore && !inAfter) {
++      removed[key] = before[key];
++    } else if (inBefore && inAfter && !Object.is(before[key], after[key])) {
++      if (JSON.stringify(before[key]) !== JSON.stringify(after[key])) {
++        changed[key] = { from: before[key], to: after[key] };
++      }
++    }
++  }
++
++  const equal =
++    Object.keys(added).length === 0 &&
++    Object.keys(removed).length === 0 &&
++    Object.keys(changed).length === 0;
++
++  return { added, removed, changed, equal };
++}
+diff --git a/packages/zod/src/v4/classic/external.ts b/packages/zod/src/v4/classic/external.ts
+index 95ee454a..462d3faa 100644
+--- a/packages/zod/src/v4/classic/external.ts
++++ b/packages/zod/src/v4/classic/external.ts
+@@ -53,3 +53,4 @@ export type {
+   ZodCoercedDate,
+ } from "./coerce.js";
+ export * as coerce from "./coerce.js";
++export { diffObjects } from "./diff-objects.js";

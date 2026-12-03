@@ -1,0 +1,17 @@
+schema_version = "1.4"
+
+[metadata]
+task_id = "task-04"
+title = "Security Redaction for Sensitive Data"
+repo = "https://github.com/colinhacks/zod.git"
+base_commit = "e8e206fa33ac5fe7ce20a2beb12d57b1cb3df653"
+generator = "N01"
+
+[verifier]
+timeout_sec = 900.0
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+build_timeout_sec = 600.0

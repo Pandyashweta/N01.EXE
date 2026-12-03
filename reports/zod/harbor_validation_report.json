@@ -1,0 +1,157 @@
+[
+  {
+    "task_id": "task-01",
+    "package_dir": "C:\\Users\\Lenovo\\Downloads\\N01\\generated\\task-01",
+    "nop": {
+      "task_id": "task-01",
+      "agent": "nop",
+      "command": "C:\\Users\\Lenovo\\AppData\\Roaming\\Python\\Python313\\Scripts\\harbor.exe run -p C:\\Users\\Lenovo\\Downloads\\N01\\generated\\task-01 -a nop -k 1 -o C:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-01\\nop --no-delete -y",
+      "exit_code": 0,
+      "reward": 0.0,
+      "duration_sec": 86.11,
+      "stdout_tail": "  1/1 Mean: 0.000 ---------------------------------------- 0:00:57 0:00:00\nadhoc \u2022 nop\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Trials \u2502 Exceptions \u2502  Mean \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Reward \u2502 Count \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 57s\nResults written to \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-01\\nop\\2026-12-03__20-53-58\\r\nesult.json\nInspect results by running `harbor view \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-01\\nop`\nShare results by running `harbor upload \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-01\\nop\\2026-12-03__20-53-58`\n\n",
+      "stderr_tail": "",
+      "job_dir": "C:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-01\\nop",
+      "passed_expectation": true,
+      "error": ""
+    },
+    "oracle": {
+      "task_id": "task-01",
+      "agent": "oracle",
+      "command": "C:\\Users\\Lenovo\\AppData\\Roaming\\Python\\Python313\\Scripts\\harbor.exe run -p C:\\Users\\Lenovo\\Downloads\\N01\\generated\\task-01 -a oracle -k 1 -o C:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-01\\oracle --no-delete -y",
+      "exit_code": 0,
+      "reward": 1.0,
+      "duration_sec": 75.64,
+      "stdout_tail": "  1/1 Mean: 1.000 ---------------------------------------- 0:00:52 0:00:00\nadhoc \u2022 oracle\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Trials \u2502 Exceptions \u2502  Mean \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Reward \u2502 Count \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 52s\nResults written to \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-01\\oracle\\2026-12-03__20-55-2\n3\\result.json\nInspect results by running `harbor view \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-01\\oracle`\nShare results by running `harbor upload \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-01\\oracle\\2026-12-03__20-55-2\n3`\n\n",
+      "stderr_tail": "",
+      "job_dir": "C:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-01\\oracle",
+      "passed_expectation": true,
+      "error": ""
+    },
+    "valid": true
+  },
+  {
+    "task_id": "task-02",
+    "package_dir": "C:\\Users\\Lenovo\\Downloads\\N01\\generated\\task-02",
+    "nop": {
+      "task_id": "task-02",
+      "agent": "nop",
+      "command": "C:\\Users\\Lenovo\\AppData\\Roaming\\Python\\Python313\\Scripts\\harbor.exe run -p C:\\Users\\Lenovo\\Downloads\\N01\\generated\\task-02 -a nop -k 1 -o C:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-02\\nop --no-delete -y",
+      "exit_code": 0,
+      "reward": 0.0,
+      "duration_sec": 74.18,
+      "stdout_tail": "  1/1 Mean: 0.000 ---------------------------------------- 0:00:51 0:00:00\nadhoc \u2022 nop\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Trials \u2502 Exceptions \u2502  Mean \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Reward \u2502 Count \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 51s\nResults written to \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-02\\nop\\2026-12-03__20-56-39\\r\nesult.json\nInspect results by running `harbor view \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-02\\nop`\nShare results by running `harbor upload \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-02\\nop\\2026-12-03__20-56-39`\n\n",
+      "stderr_tail": "",
+      "job_dir": "C:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-02\\nop",
+      "passed_expectation": true,
+      "error": ""
+    },
+    "oracle": {
+      "task_id": "task-02",
+      "agent": "oracle",
+      "command": "C:\\Users\\Lenovo\\AppData\\Roaming\\Python\\Python313\\Scripts\\harbor.exe run -p C:\\Users\\Lenovo\\Downloads\\N01\\generated\\task-02 -a oracle -k 1 -o C:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-02\\oracle --no-delete -y",
+      "exit_code": 0,
+      "reward": 1.0,
+      "duration_sec": 72.56,
+      "stdout_tail": "  1/1 Mean: 1.000 ---------------------------------------- 0:00:52 0:00:00\nadhoc \u2022 oracle\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Trials \u2502 Exceptions \u2502  Mean \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Reward \u2502 Count \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 52s\nResults written to \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-02\\oracle\\2026-12-03__20-57-5\n4\\result.json\nInspect results by running `harbor view \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-02\\oracle`\nShare results by running `harbor upload \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-02\\oracle\\2026-12-03__20-57-5\n4`\n\n",
+      "stderr_tail": "",
+      "job_dir": "C:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-02\\oracle",
+      "passed_expectation": true,
+      "error": ""
+    },
+    "valid": true
+  },
+  {
+    "task_id": "task-03",
+    "package_dir": "C:\\Users\\Lenovo\\Downloads\\N01\\generated\\task-03",
+    "nop": {
+      "task_id": "task-03",
+      "agent": "nop",
+      "command": "C:\\Users\\Lenovo\\AppData\\Roaming\\Python\\Python313\\Scripts\\harbor.exe run -p C:\\Users\\Lenovo\\Downloads\\N01\\generated\\task-03 -a nop -k 1 -o C:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-03\\nop --no-delete -y",
+      "exit_code": 0,
+      "reward": 0.0,
+      "duration_sec": 72.28,
+      "stdout_tail": "  1/1 Mean: 0.000 ---------------------------------------- 0:00:50 0:00:00\nadhoc \u2022 nop\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Trials \u2502 Exceptions \u2502  Mean \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Reward \u2502 Count \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 50s\nResults written to \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-03\\nop\\2026-12-03__20-59-05\\r\nesult.json\nInspect results by running `harbor view \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-03\\nop`\nShare results by running `harbor upload \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-03\\nop\\2026-12-03__20-59-05`\n\n",
+      "stderr_tail": "",
+      "job_dir": "C:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-03\\nop",
+      "passed_expectation": true,
+      "error": ""
+    },
+    "oracle": {
+      "task_id": "task-03",
+      "agent": "oracle",
+      "command": "C:\\Users\\Lenovo\\AppData\\Roaming\\Python\\Python313\\Scripts\\harbor.exe run -p C:\\Users\\Lenovo\\Downloads\\N01\\generated\\task-03 -a oracle -k 1 -o C:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-03\\oracle --no-delete -y",
+      "exit_code": 0,
+      "reward": 1.0,
+      "duration_sec": 70.59,
+      "stdout_tail": "  1/1 Mean: 1.000 ---------------------------------------- 0:00:48 0:00:00\nadhoc \u2022 oracle\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Trials \u2502 Exceptions \u2502  Mean \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Reward \u2502 Count \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 48s\nResults written to \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-03\\oracle\\2026-12-03__21-00-1\n7\\result.json\nInspect results by running `harbor view \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-03\\oracle`\nShare results by running `harbor upload \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-03\\oracle\\2026-12-03__21-00-1\n7`\n\n",
+      "stderr_tail": "",
+      "job_dir": "C:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-03\\oracle",
+      "passed_expectation": true,
+      "error": ""
+    },
+    "valid": true
+  },
+  {
+    "task_id": "task-04",
+    "package_dir": "C:\\Users\\Lenovo\\Downloads\\N01\\generated\\task-04",
+    "nop": {
+      "task_id": "task-04",
+      "agent": "nop",
+      "command": "C:\\Users\\Lenovo\\AppData\\Roaming\\Python\\Python313\\Scripts\\harbor.exe run -p C:\\Users\\Lenovo\\Downloads\\N01\\generated\\task-04 -a nop -k 1 -o C:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-04\\nop --no-delete -y",
+      "exit_code": 0,
+      "reward": 0.0,
+      "duration_sec": 63.93,
+      "stdout_tail": "  1/1 Mean: 0.000 ---------------------------------------- 0:00:47 0:00:00\nadhoc \u2022 nop\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Trials \u2502 Exceptions \u2502  Mean \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Reward \u2502 Count \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 47s\nResults written to \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-04\\nop\\2026-12-03__21-01-28\\r\nesult.json\nInspect results by running `harbor view \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-04\\nop`\nShare results by running `harbor upload \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-04\\nop\\2026-12-03__21-01-28`\n\n",
+      "stderr_tail": "",
+      "job_dir": "C:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-04\\nop",
+      "passed_expectation": true,
+      "error": ""
+    },
+    "oracle": {
+      "task_id": "task-04",
+      "agent": "oracle",
+      "command": "C:\\Users\\Lenovo\\AppData\\Roaming\\Python\\Python313\\Scripts\\harbor.exe run -p C:\\Users\\Lenovo\\Downloads\\N01\\generated\\task-04 -a oracle -k 1 -o C:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-04\\oracle --no-delete -y",
+      "exit_code": 0,
+      "reward": 1.0,
+      "duration_sec": 69.88,
+      "stdout_tail": "  1/1 Mean: 1.000 ---------------------------------------- 0:00:51 0:00:00\nadhoc \u2022 oracle\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Trials \u2502 Exceptions \u2502  Mean \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Reward \u2502 Count \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 51s\nResults written to \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-04\\oracle\\2026-12-03__21-02-3\n3\\result.json\nInspect results by running `harbor view \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-04\\oracle`\nShare results by running `harbor upload \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-04\\oracle\\2026-12-03__21-02-3\n3`\n\n",
+      "stderr_tail": "",
+      "job_dir": "C:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-04\\oracle",
+      "passed_expectation": true,
+      "error": ""
+    },
+    "valid": true
+  },
+  {
+    "task_id": "task-05",
+    "package_dir": "C:\\Users\\Lenovo\\Downloads\\N01\\generated\\task-05",
+    "nop": {
+      "task_id": "task-05",
+      "agent": "nop",
+      "command": "C:\\Users\\Lenovo\\AppData\\Roaming\\Python\\Python313\\Scripts\\harbor.exe run -p C:\\Users\\Lenovo\\Downloads\\N01\\generated\\task-05 -a nop -k 1 -o C:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-05\\nop --no-delete -y",
+      "exit_code": 0,
+      "reward": 0.0,
+      "duration_sec": 68.97,
+      "stdout_tail": "  1/1 Mean: 0.000 ---------------------------------------- 0:00:48 0:00:00\nadhoc \u2022 nop\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Trials \u2502 Exceptions \u2502  Mean \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Reward \u2502 Count \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 48s\nResults written to \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-05\\nop\\2026-12-03__21-03-42\\r\nesult.json\nInspect results by running `harbor view \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-05\\nop`\nShare results by running `harbor upload \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-05\\nop\\2026-12-03__21-03-42`\n\n",
+      "stderr_tail": "",
+      "job_dir": "C:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-05\\nop",
+      "passed_expectation": true,
+      "error": ""
+    },
+    "oracle": {
+      "task_id": "task-05",
+      "agent": "oracle",
+      "command": "C:\\Users\\Lenovo\\AppData\\Roaming\\Python\\Python313\\Scripts\\harbor.exe run -p C:\\Users\\Lenovo\\Downloads\\N01\\generated\\task-05 -a oracle -k 1 -o C:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-05\\oracle --no-delete -y",
+      "exit_code": 0,
+      "reward": 1.0,
+      "duration_sec": 73.4,
+      "stdout_tail": "  1/1 Mean: 1.000 ---------------------------------------- 0:00:51 0:00:00\nadhoc \u2022 oracle\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Trials \u2502 Exceptions \u2502  Mean \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Reward \u2502 Count \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 51s\nResults written to \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-05\\oracle\\2026-12-03__21-04-5\n1\\result.json\nInspect results by running `harbor view \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-05\\oracle`\nShare results by running `harbor upload \nC:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-05\\oracle\\2026-12-03__21-04-5\n1`\n\n",
+      "stderr_tail": "",
+      "job_dir": "C:\\Users\\Lenovo\\Downloads\\N01\\reports\\harbor\\task-05\\oracle",
+      "passed_expectation": true,
+      "error": ""
+    },
+    "valid": true
+  }
+]

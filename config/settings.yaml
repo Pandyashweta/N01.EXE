@@ -1,0 +1,42 @@
+project:
+  name: N01
+  version: "0.1.0"
+  zero_cost_policy: true
+
+repository:
+  name: zod
+  url: https://github.com/colinhacks/zod.git
+  language: typescript
+  package_manager: pnpm
+  test_runner: vitest
+  install_command: "pnpm install"
+  build_command: "pnpm build"
+  test_command: "pnpm exec vitest run packages/zod/src/v4/classic/tests"
+  preferred_tag: "v4.5.4"
+  pinned_commit: "e8e206fa33ac5fe7ce20a2beb12d57b1cb3df653"
+  local_path: "workspace/repositories/zod"
+
+llm:
+  provider: ollama
+  base_url: "http://localhost:11434"
+  model: "qwen2.5-coder:3b"
+  num_ctx: 4096
+  temperature: 0.2
+  max_tokens: 2048
+  timeout_sec: 180
+  max_retries: 2
+  sequential_only: true
+  deterministic_fallback: true
+
+generation:
+  target_task_count: 5
+  harbor_schema_version: "1.4"
+  verifier_timeout_sec: 900.0
+  agent_timeout_sec: 900.0
+  environment_build_timeout_sec: 600.0
+
+paths:
+  workspace_dir: "workspace"
+  analysis_dir: "workspace/analysis"
+  generated_dir: "generated"
+  reports_dir: "reports"

@@ -1,0 +1,43 @@
+{
+  "repository": "https://github.com/colinhacks/zod.git",
+  "commit_hash": "e8e206fa33ac5fe7ce20a2beb12d57b1cb3df653",
+  "distinct_count": 5,
+  "all_novel_in_source": true,
+  "tasks": [
+    {
+      "task_id": "task-01",
+      "category": "error-formatting",
+      "symbol": "z.formatIssuePaths",
+      "preexisting_source_matches": 0,
+      "distinct_behavior": "Groups ZodError issues into normalized dot-and-bracket path strings mapped to message arrays."
+    },
+    {
+      "task_id": "task-02",
+      "category": "schema-introspection",
+      "symbol": "z.summarizeSchema",
+      "preexisting_source_matches": 0,
+      "distinct_behavior": "Extracts schema type, optionality, and object field metadata without executing validation."
+    },
+    {
+      "task_id": "task-03",
+      "category": "batch-validation",
+      "symbol": "z.validateBatch",
+      "preexisting_source_matches": 0,
+      "distinct_behavior": "Partitions heterogeneous record arrays into indexed valid items and structured per-index issues."
+    },
+    {
+      "task_id": "task-04",
+      "category": "security-redaction",
+      "symbol": "z.redact",
+      "preexisting_source_matches": 0,
+      "distinct_behavior": "Recursively masks sensitive keys in objects and arrays without mutating caller inputs."
+    },
+    {
+      "task_id": "task-05",
+      "category": "schema-diffing",
+      "symbol": "z.diffObjects",
+      "preexisting_source_matches": 0,
+      "distinct_behavior": "Validates two payloads against a schema and computes added, removed, and changed fields."
+    }
+  ]
+}

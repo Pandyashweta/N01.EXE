@@ -1,0 +1,57 @@
+[
+  {
+    "task_id": "task-01",
+    "title": "Error Formatting with Custom Messages",
+    "category": "error-formatting",
+    "generated_by": "ollama:qwen2.5-coder:3b",
+    "baseline_failed": true,
+    "regression_passed": true,
+    "mutation_caught": true,
+    "solution_verified": true,
+    "package_dir": "C:\\Users\\Lenovo\\Downloads\\N01\\generated\\task-01"
+  },
+  {
+    "task_id": "task-02",
+    "title": "Schema Introspection with Type Hints",
+    "category": "schema-introspection",
+    "generated_by": "ollama:qwen2.5-coder:3b",
+    "baseline_failed": true,
+    "regression_passed": true,
+    "mutation_caught": true,
+    "solution_verified": true,
+    "package_dir": "C:\\Users\\Lenovo\\Downloads\\N01\\generated\\task-02"
+  },
+  {
+    "task_id": "task-03",
+    "title": "Batch Validation with Parallel Execution",
+    "category": "batch-validation",
+    "generated_by": "ollama:qwen2.5-coder:3b",
+    "baseline_failed": true,
+    "regression_passed": true,
+    "mutation_caught": true,
+    "solution_verified": true,
+    "package_dir": "C:\\Users\\Lenovo\\Downloads\\N01\\generated\\task-03"
+  },
+  {
+    "task_id": "task-04",
+    "title": "Security Redaction for Sensitive Data",
+    "category": "security-redaction",
+    "generated_by": "ollama:qwen2.5-coder:3b",
+    "baseline_failed": true,
+    "regression_passed": true,
+    "mutation_caught": true,
+    "solution_verified": true,
+    "package_dir": "C:\\Users\\Lenovo\\Downloads\\N01\\generated\\task-04"
+  },
+  {
+    "task_id": "task-05",
+    "title": "Schema Diffing with Detailed Changes",
+    "category": "schema-diffing",
+    "generated_by": "ollama:qwen2.5-coder:3b",
+    "baseline_failed": true,
+    "regression_passed": true,
+    "mutation_caught": true,
+    "solution_verified": true,
+    "package_dir": "C:\\Users\\Lenovo\\Downloads\\N01\\generated\\task-05"
+  }
+]

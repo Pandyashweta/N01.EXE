@@ -1,0 +1,42 @@
+diff --git a/packages/zod/src/v4/classic/external.ts b/packages/zod/src/v4/classic/external.ts
+index 95ee454a..ede773c2 100644
+--- a/packages/zod/src/v4/classic/external.ts
++++ b/packages/zod/src/v4/classic/external.ts
+@@ -53,3 +53,4 @@ export type {
+   ZodCoercedDate,
+ } from "./coerce.js";
+ export * as coerce from "./coerce.js";
++export { formatIssuePaths } from "./format-issue-paths.js";
+diff --git a/packages/zod/src/v4/classic/format-issue-paths.ts b/packages/zod/src/v4/classic/format-issue-paths.ts
+new file mode 100644
+index 00000000..5b5d720b
+--- /dev/null
++++ b/packages/zod/src/v4/classic/format-issue-paths.ts
+@@ -0,0 +1,27 @@
++import type * as core from "../core/index.js";
++
++function toPathString(path: readonly PropertyKey[]): string {
++  if (path.length === 0) return "_root";
++  let out = "";
++  for (const segment of path) {
++    if (typeof segment === "number") {
++      out += `[${segment}]`;
++    } else {
++      const key = String(segment);
++      out += out.length === 0 ? key : `.${key}`;
++    }
++  }
++  return out;
++}
++
++export function formatIssuePaths(error: core.$ZodError): Record<string, string[]> {
++  const grouped: Record<string, string[]> = {};
++  for (const issue of error.issues) {
++    const key = toPathString(issue.path);
++    if (!grouped[key]) {
++      grouped[key] = [];
++    }
++    grouped[key].push(issue.message);
++  }
++  return grouped;
++}

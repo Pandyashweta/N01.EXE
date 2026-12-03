@@ -1,0 +1,52 @@
+diff --git a/packages/zod/src/v4/classic/external.ts b/packages/zod/src/v4/classic/external.ts
+index 95ee454a..8fa17eab 100644
+--- a/packages/zod/src/v4/classic/external.ts
++++ b/packages/zod/src/v4/classic/external.ts
+@@ -53,3 +53,4 @@ export type {
+   ZodCoercedDate,
+ } from "./coerce.js";
+ export * as coerce from "./coerce.js";
++export { redact } from "./redact.js";
+diff --git a/packages/zod/src/v4/classic/redact.ts b/packages/zod/src/v4/classic/redact.ts
+new file mode 100644
+index 00000000..91aa2097
+--- /dev/null
++++ b/packages/zod/src/v4/classic/redact.ts
+@@ -0,0 +1,37 @@
++import type * as core from "../core/index.js";
++
++export interface RedactOptions {
++  replacement?: string;
++  sensitiveKeys?: string[];
++}
++
++const DEFAULT_SENSITIVE_KEYS = ["password", "secret", "token", "apikey", "api_key", "authorization", "ssn"];
++
++function redactValue(value: unknown, sensitive: Set<string>, replacement: string): unknown {
++  if (Array.isArray(value)) {
++    return value.map((item) => redactValue(item, sensitive, replacement));
++  }
++  if (value !== null && typeof value === "object") {
++    const result: Record<string, unknown> = {};
++    for (const [key, val] of Object.entries(value as Record<string, unknown>)) {
++      if (sensitive.has(key.toLowerCase())) {
++        result[key] = replacement;
++      } else {
++        result[key] = redactValue(val, sensitive, replacement);
++      }
++    }
++    return result;
++  }
++  return value;
++}
++
++export function redact<T extends core.$ZodType>(
++  _schema: T,
++  input: unknown,
++  options?: RedactOptions
++): unknown {
++  const replacement = options?.replacement ?? "[REDACTED]";
++  const keys = options?.sensitiveKeys ?? DEFAULT_SENSITIVE_KEYS;
++  const sensitive = new Set(keys.map((k) => k.toLowerCase()));
++  return redactValue(input, sensitive, replacement);
++}

@@ -1,0 +1,58 @@
+diff --git a/packages/zod/src/v4/classic/external.ts b/packages/zod/src/v4/classic/external.ts
+index 95ee454a..363e78f6 100644
+--- a/packages/zod/src/v4/classic/external.ts
++++ b/packages/zod/src/v4/classic/external.ts
+@@ -53,3 +53,4 @@ export type {
+   ZodCoercedDate,
+ } from "./coerce.js";
+ export * as coerce from "./coerce.js";
++export { summarizeSchema } from "./summarize-schema.js";
+diff --git a/packages/zod/src/v4/classic/summarize-schema.ts b/packages/zod/src/v4/classic/summarize-schema.ts
+new file mode 100644
+index 00000000..260a13cc
+--- /dev/null
++++ b/packages/zod/src/v4/classic/summarize-schema.ts
+@@ -0,0 +1,43 @@
++import type * as core from "../core/index.js";
++
++export interface SchemaFieldSummary {
++  name: string;
++  type: string;
++  optional: boolean;
++}
++
++export interface SchemaSummary {
++  type: string;
++  optional: boolean;
++  fields: SchemaFieldSummary[];
++}
++
++function unwrapOptional(schema: any): { inner: any; optional: boolean } {
++  let current = schema;
++  let optional = false;
++  while (current?._zod?.def?.type === "optional" || current?._zod?.def?.type === "default") {
++    optional = true;
++    current = current._zod.def.innerType;
++  }
++  return { inner: current, optional };
++}
++
++export function summarizeSchema(schema: core.$ZodType): SchemaSummary {
++  const { inner, optional } = unwrapOptional(schema);
++  const def = inner?._zod?.def;
++  const type = String(def?.type ?? "unknown");
++  const fields: SchemaFieldSummary[] = [];
++
++  if (type === "object" && def?.shape) {
++    for (const [name, fieldSchema] of Object.entries(def.shape)) {
++      const unwrapped = unwrapOptional(fieldSchema);
++      fields.push({
++        name,
++        type: String(unwrapped.inner?._zod?.def?.type ?? "unknown"),
++        optional: unwrapped.optional,
++      });
++    }
++  }
++
++  return { type, optional, fields };
++}

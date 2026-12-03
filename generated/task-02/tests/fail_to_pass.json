@@ -1,0 +1,7 @@
+{
+  "test_file": "packages/zod/src/v4/classic/tests/n01_task_02.test.ts",
+  "tests": [
+    "extracts object field metadata including optionality and type",
+    "summarizes primitive and array schemas"
+  ]
+}

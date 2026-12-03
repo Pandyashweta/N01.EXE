@@ -1,0 +1,7 @@
+{
+  "test_file": "packages/zod/src/v4/classic/tests/n01_task_01.test.ts",
+  "tests": [
+    "groups ZodError issues by dot and bracket path",
+    "uses _root for root-level validation errors"
+  ]
+}

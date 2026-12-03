@@ -1,0 +1,7 @@
+{
+  "test_file": "packages/zod/src/v4/classic/tests/n01_task_05.test.ts",
+  "tests": [
+    "identifies added, removed, and changed fields",
+    "reports equal true when objects match"
+  ]
+}

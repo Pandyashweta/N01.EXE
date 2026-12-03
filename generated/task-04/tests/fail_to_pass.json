@@ -1,0 +1,8 @@
+{
+  "test_file": "packages/zod/src/v4/classic/tests/n01_task_04.test.ts",
+  "tests": [
+    "masks sensitive keys while preserving non-sensitive fields",
+    "supports nested objects, arrays, and custom replacement",
+    "handles empty objects and nullish values safely"
+  ]
+}

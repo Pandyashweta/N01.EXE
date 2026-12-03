@@ -1,0 +1,6 @@
+{
+  "tests": [
+    "packages/zod/src/v4/classic/tests/string.test.ts",
+    "packages/zod/src/v4/classic/tests/object.test.ts"
+  ]
+}

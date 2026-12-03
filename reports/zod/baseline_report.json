@@ -1,0 +1,14 @@
+{
+  "repo_name": "zod",
+  "repo_url": "https://github.com/colinhacks/zod.git",
+  "local_path": "C:\\Users\\Lenovo\\Downloads\\N01\\workspace\\repositories\\zod",
+  "commit_hash": "e8e206fa33ac5fe7ce20a2beb12d57b1cb3df653",
+  "tag_or_ref": "v4.5.4",
+  "clean": true,
+  "install_ok": true,
+  "build_ok": true,
+  "tests_ok": true,
+  "test_command": "pnpm exec vitest run packages/zod/src/v4/classic/tests",
+  "test_summary": "\u001b[2m Test Files \u001b[22m \u001b[1m\u001b[32m267 passed\u001b[39m\u001b[22m\u001b[90m (267)\u001b[39m | \u001b[2m      Tests \u001b[22m \u001b[1m\u001b[32m4493 passed\u001b[39m\u001b[22m\u001b[90m (4493)\u001b[39m",
+  "duration_sec": 90.82
+}

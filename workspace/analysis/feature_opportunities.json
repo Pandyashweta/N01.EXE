@@ -1,0 +1,67 @@
+[
+  {
+    "id": "4",
+    "title": "Error Formatting with Custom Messages",
+    "category": "error-formatting",
+    "target_files": [
+      "packages/zod/zod.ts"
+    ],
+    "rationale": "Allow users to customize error messages for Zod validation errors, providing more context and user-friendly error messages.",
+    "feasibility_score": 0.9,
+    "novelty_score": 0.7,
+    "dependencies": [],
+    "rejected_reason": null
+  },
+  {
+    "id": "1",
+    "title": "Schema Introspection with Type Hints",
+    "category": "schema-introspection",
+    "target_files": [
+      "packages/zod/zod.ts"
+    ],
+    "rationale": "Introduce a method to introspect Zod schemas and return their type hints, which can be useful for debugging and documentation purposes.",
+    "feasibility_score": 0.8,
+    "novelty_score": 0.7,
+    "dependencies": [],
+    "rejected_reason": null
+  },
+  {
+    "id": "2",
+    "title": "Batch Validation with Parallel Execution",
+    "category": "batch-validation",
+    "target_files": [
+      "packages/zod/zod.ts"
+    ],
+    "rationale": "Allow users to validate multiple schemas in parallel, improving performance for large datasets.",
+    "feasibility_score": 0.9,
+    "novelty_score": 0.6,
+    "dependencies": [],
+    "rejected_reason": null
+  },
+  {
+    "id": "3",
+    "title": "Security Redaction for Sensitive Data",
+    "category": "security-redaction",
+    "target_files": [
+      "packages/zod/zod.ts"
+    ],
+    "rationale": "Provide a method to redact sensitive data from Zod errors, ensuring that sensitive information is not exposed in error messages.",
+    "feasibility_score": 0.7,
+    "novelty_score": 0.8,
+    "dependencies": [],
+    "rejected_reason": null
+  },
+  {
+    "id": "5",
+    "title": "Schema Diffing with Detailed Changes",
+    "category": "schema-diffing",
+    "target_files": [
+      "packages/zod/zod.ts"
+    ],
+    "rationale": "Provide a method to compare two Zod schemas and return detailed changes between them, helping users understand schema modifications.",
+    "feasibility_score": 0.8,
+    "novelty_score": 0.6,
+    "dependencies": [],
+    "rejected_reason": null
+  }
+]

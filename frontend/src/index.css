@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #060a0c;
+  --surface: #0d1419;
+  --mint: #e0f2fe;
+  --accent: #e0f2fe;
+  --on-accent: #070b06;
+  --sage: #75a6c7;
+  --border: #396079;
+  --amber: #bce283;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  border-radius: 0 !important;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--mint);
+  font-family: "VT323", ui-monospace, monospace;
+  font-size: 20px;
+  line-height: 1.25em;
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.preset-h3 {
+  font-family: "Press Start 2P", ui-monospace, monospace;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.6em;
+  letter-spacing: -0.04em;
+}
+
+.preset-ui {
+  font-family: "VT323", ui-monospace, monospace;
+  font-size: 20px;
+  line-height: 1.2em;
+  letter-spacing: -0.02em;
+}
+
+.preset-micro {
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.6em;
+  letter-spacing: -0.02em;
+}
+
+.preset-mono {
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-size: 12px;
+  line-height: 1.6em;
+}
+
+@keyframes statusPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.25; }
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+  background: var(--amber);
+  animation: 2.2s steps(2, end) infinite statusPulse;
+}

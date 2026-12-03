@@ -1,0 +1,19 @@
+{
+  "name": "N01.AI-BOT",
+  "short_name": "N01.EXE",
+  "icons": [
+    {
+      "src": "/favicon_io/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon_io/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#e0f2fe",
+  "background_color": "#070b06",
+  "display": "standalone"
+}

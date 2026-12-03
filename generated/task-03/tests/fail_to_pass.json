@@ -1,0 +1,8 @@
+{
+  "test_file": "packages/zod/src/v4/classic/tests/n01_task_03.test.ts",
+  "tests": [
+    "partitions valid and invalid items with original indices",
+    "handles empty batch input",
+    "marks allValid true when every item succeeds"
+  ]
+}

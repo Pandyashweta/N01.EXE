@@ -1,0 +1,58 @@
+diff --git a/packages/zod/src/v4/classic/external.ts b/packages/zod/src/v4/classic/external.ts
+index 95ee454a..24f239d3 100644
+--- a/packages/zod/src/v4/classic/external.ts
++++ b/packages/zod/src/v4/classic/external.ts
+@@ -53,3 +53,4 @@ export type {
+   ZodCoercedDate,
+ } from "./coerce.js";
+ export * as coerce from "./coerce.js";
++export { validateBatch } from "./validate-batch.js";
+diff --git a/packages/zod/src/v4/classic/validate-batch.ts b/packages/zod/src/v4/classic/validate-batch.ts
+new file mode 100644
+index 00000000..1e374fe7
+--- /dev/null
++++ b/packages/zod/src/v4/classic/validate-batch.ts
+@@ -0,0 +1,43 @@
++import type * as core from "../core/index.js";
++import { safeParse } from "./parse.js";
++
++export interface BatchValidItem<T> {
++  index: number;
++  data: T;
++}
++
++export interface BatchInvalidItem {
++  index: number;
++  issues: core.$ZodIssue[];
++}
++
++export interface BatchValidationResult<T> {
++  total: number;
++  valid: BatchValidItem<T>[];
++  invalid: BatchInvalidItem[];
++  allValid: boolean;
++}
++
++export function validateBatch<T extends core.$ZodType>(
++  schema: T,
++  items: readonly unknown[]
++): BatchValidationResult<core.output<T>> {
++  const valid: BatchValidItem<core.output<T>>[] = [];
++  const invalid: BatchInvalidItem[] = [];
++
++  for (let index = 0; index < items.length; index++) {
++    const parsed = safeParse(schema, items[index]);
++    if (parsed.success) {
++      valid.push({ index, data: parsed.data });
++    } else {
++      invalid.push({ index, issues: parsed.error.issues });
++    }
++  }
++
++  return {
++    total: items.length,
++    valid,
++    invalid,
++    allValid: invalid.length === 0,
++  };
++}

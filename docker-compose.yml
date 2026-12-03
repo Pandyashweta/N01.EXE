@@ -1,0 +1,94 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: n01
+      POSTGRES_PASSWORD: n01_local_dev_password
+      POSTGRES_DB: n01
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U n01"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  minio:
+    image: minio/minio:latest
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: n01admin
+      MINIO_ROOT_PASSWORD: n01admin_password
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - minio_data:/data
+
+  backend:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile.backend
+    environment:
+      N01_DATABASE_URL: postgresql://n01:n01_local_dev_password@postgres:5432/n01
+      N01_REDIS_URL: redis://redis:6379/0
+      N01_S3_ENDPOINT: http://minio:9000
+      N01_S3_ACCESS_KEY: n01admin
+      N01_S3_SECRET_KEY: n01admin_password
+      N01_S3_BUCKET: n01-artifacts
+      N01_JWT_SECRET: ${N01_JWT_SECRET:-change-me-in-production}
+      N01_OLLAMA_BASE_URL: http://host.docker.internal:11434
+    ports:
+      - "8000:8000"
+    volumes:
+      - n01_workspaces:/app/workspace/users
+    depends_on:
+      - postgres
+      - redis
+      - minio
+
+  worker:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile.worker
+    environment:
+      N01_DATABASE_URL: postgresql://n01:n01_local_dev_password@postgres:5432/n01
+      N01_REDIS_URL: redis://redis:6379/0
+      N01_S3_ENDPOINT: http://minio:9000
+      N01_S3_ACCESS_KEY: n01admin
+      N01_S3_SECRET_KEY: n01admin_password
+      N01_S3_BUCKET: n01-artifacts
+      N01_OLLAMA_BASE_URL: http://host.docker.internal:11434
+    volumes:
+      - n01_workspaces:/app/workspace/users
+      - /var/run/docker.sock:/var/run/docker.sock
+    depends_on:
+      - postgres
+      - redis
+      - minio
+
+  frontend:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile.frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+
+volumes:
+  pg_data:
+  minio_data:
+  n01_workspaces:

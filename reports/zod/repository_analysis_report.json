@@ -1,0 +1,606 @@
+{
+  "repo_name": "zod",
+  "commit_hash": "e8e206fa33ac5fe7ce20a2beb12d57b1cb3df653",
+  "package_manager": "pnpm",
+  "test_runner": "vitest",
+  "workspace_packages": [
+    "bench",
+    "docs",
+    "integration",
+    "resolution",
+    "treeshake",
+    "tsc",
+    "zod"
+  ],
+  "source_files_count": 375,
+  "test_files_count": 196,
+  "key_modules": [
+    {
+      "path": "packages/bench/arktype-morph-test.ts",
+      "exports": [],
+      "line_count": 72,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/bench-invalid.ts",
+      "exports": [],
+      "line_count": 148,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/benchUtil.ts",
+      "exports": [
+        "formatNumber",
+        "makeData",
+        "makeSchema",
+        "randomPick",
+        "randomString"
+      ],
+      "line_count": 69,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/compile-array-build.ts",
+      "exports": [],
+      "line_count": 122,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/compile-base64-inline-vs-hoist.ts",
+      "exports": [],
+      "line_count": 120,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/compile-codec-direction.ts",
+      "exports": [],
+      "line_count": 154,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/compile-endswith.ts",
+      "exports": [],
+      "line_count": 49,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/compile-helper-scope.ts",
+      "exports": [],
+      "line_count": 109,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/compile-includes.ts",
+      "exports": [],
+      "line_count": 42,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/compile-matrix.ts",
+      "exports": [],
+      "line_count": 450,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/compile-object-build.ts",
+      "exports": [],
+      "line_count": 235,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/compile-output.ts",
+      "exports": [],
+      "line_count": 274,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/compile-overwrite.ts",
+      "exports": [],
+      "line_count": 53,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/compile-passthrough.ts",
+      "exports": [],
+      "line_count": 310,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/compile-scaling.ts",
+      "exports": [],
+      "line_count": 64,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/compile-startswith.ts",
+      "exports": [],
+      "line_count": 56,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/compile-tuple.ts",
+      "exports": [],
+      "line_count": 67,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/compile-validate-vs-parse.ts",
+      "exports": [],
+      "line_count": 194,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/compile-vs-arktype.ts",
+      "exports": [],
+      "line_count": 477,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/compile-vs-zod-compiler.ts",
+      "exports": [],
+      "line_count": 591,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/compile-wrapper-cost.ts",
+      "exports": [],
+      "line_count": 150,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/compile.ts",
+      "exports": [],
+      "line_count": 66,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/datetime-regex.ts",
+      "exports": [],
+      "line_count": 52,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/discriminated-union.ts",
+      "exports": [],
+      "line_count": 159,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/failing-safeparse.ts",
+      "exports": [],
+      "line_count": 44,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/init.ts",
+      "exports": [],
+      "line_count": 89,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/instanceof.ts",
+      "exports": [],
+      "line_count": 69,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/ipv4-regex.ts",
+      "exports": [],
+      "line_count": 46,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/jit-union.ts",
+      "exports": [],
+      "line_count": 79,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/key-iteration.ts",
+      "exports": [],
+      "line_count": 50,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/lazy-box.ts",
+      "exports": [
+        "lazyWithGetterOverride",
+        "lazyWithInternalProp",
+        "lazyWithScopeProp"
+      ],
+      "line_count": 59,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/libs.ts",
+      "exports": [],
+      "line_count": 57,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/memory/dict-mode.ts",
+      "exports": [],
+      "line_count": 80,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/memory/harness.ts",
+      "exports": [
+        "Measurement",
+        "collect",
+        "fmtBytes",
+        "heapUsed",
+        "measure",
+        "measureStable",
+        "table"
+      ],
+      "line_count": 82,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/memory/leaks.ts",
+      "exports": [],
+      "line_count": 143,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/memory/own-props.ts",
+      "exports": [],
+      "line_count": 49,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/memory/prop-arrays.ts",
+      "exports": [],
+      "line_count": 61,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/memory/prop-slack.ts",
+      "exports": [],
+      "line_count": 44,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/memory/realworld.ts",
+      "exports": [],
+      "line_count": 76,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/memory/retainers.ts",
+      "exports": [
+        "Graph",
+        "findNodes",
+        "loadGraph",
+        "shortestPaths",
+        "snapshotNow"
+      ],
+      "line_count": 122,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/memory/schema-footprint.ts",
+      "exports": [],
+      "line_count": 79,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/memory/snapshot.ts",
+      "exports": [
+        "DiffRow",
+        "NodeRow",
+        "diffAllocation"
+      ],
+      "line_count": 133,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/memory/survey.ts",
+      "exports": [],
+      "line_count": 80,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/memory/throughput.ts",
+      "exports": [],
+      "line_count": 79,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/metabench.ts",
+      "exports": [
+        "benchWithData",
+        "metabench"
+      ],
+      "line_count": 227,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/moltar-libs.ts",
+      "exports": [],
+      "line_count": 320,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/object-moltar-jitless.ts",
+      "exports": [],
+      "line_count": 89,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/object-moltar.ts",
+      "exports": [],
+      "line_count": 81,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/object.ts",
+      "exports": [],
+      "line_count": 48,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/property-access.ts",
+      "exports": [
+        "objA",
+        "objB",
+        "objC",
+        "objD",
+        "objE"
+      ],
+      "line_count": 84,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/safe.ts",
+      "exports": [],
+      "line_count": 66,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/safeparse.ts",
+      "exports": [],
+      "line_count": 40,
+      "category": "package"
+    },
+    {
+      "path": "packages/bench/typia-case/src/index.ts",
+      "exports": [
+        "clone",
+        "equals",
+        "is"
+      ],
+      "line_count": 19,
+      "category": "package"
+    },
+    {
+      "path": "packages/docs/.source/index.ts",
+      "exports": [
+        "blogPosts",
+        "docs"
+      ],
+      "line_count": 27,
+      "category": "package"
+    },
+    {
+      "path": "packages/docs/app/llms-full.txt/route.ts",
+      "exports": [
+        "GET",
+        "revalidate"
+      ],
+      "line_count": 44,
+      "category": "package"
+    },
+    {
+      "path": "packages/docs/app/llms.txt/route.ts",
+      "exports": [
+        "GET",
+        "revalidate"
+      ],
+      "line_count": 99,
+      "category": "package"
+    },
+    {
+      "path": "packages/docs/loaders/get-llm-text.ts",
+      "exports": [
+        "getLLMText"
+      ],
+      "line_count": 43,
+      "category": "package"
+    },
+    {
+      "path": "packages/docs/loaders/source.ts",
+      "exports": [
+        "blog",
+        "formatDate",
+        "source"
+      ],
+      "line_count": 35,
+      "category": "package"
+    },
+    {
+      "path": "packages/docs/loaders/stars.ts",
+      "exports": [
+        "fetchStars"
+      ],
+      "line_count": 80,
+      "category": "package"
+    },
+    {
+      "path": "packages/docs/source.config.ts",
+      "exports": [
+        "blogPosts",
+        "docs"
+      ],
+      "line_count": 20,
+      "category": "package"
+    }
+  ],
+  "public_exports": [
+    "ARKTYPE",
+    "AnyFunc",
+    "AnyZodObject",
+    "AnyZodTuple",
+    "ArrayCardinality",
+    "ArrayKeys",
+    "ArraySchema",
+    "AssertArray",
+    "AssertEqual",
+    "AssertExtends",
+    "AssertNotEqual",
+    "AsyncParseReturnType",
+    "BIGINT_FORMAT_RANGES",
+    "BRAND",
+    "BaseSchema",
+    "BooleanSchema",
+    "BuiltIn",
+    "CONSTANT_CATCH",
+    "CatchallInput",
+    "CatchallOutput",
+    "CheckFn",
+    "CheckParams",
+    "CheckStringFormatParams",
+    "CheckTypeParams",
+    "CleanKey",
+    "CompileOptions",
+    "ConcatenateTupleOfStrings",
+    "Constructor",
+    "ConvertPartsToStringTuple",
+    "Converter",
+    "CustomErrorParams",
+    "DIRTY",
+    "DeepPartial",
+    "DenormalizedError",
+    "DiffRow",
+    "Doc",
+    "EMPTY_PATH",
+    "Effect",
+    "EmitParams",
+    "EmptyObject",
+    "EmptyToNever",
+    "EnumLike",
+    "EnumValue",
+    "EnumValues",
+    "ErrMessage",
+    "ErrorMapCtx",
+    "Exactly",
+    "Extend",
+    "ExtractIndexSignature",
+    "FailureResult",
+    "File",
+    "FilterEnum",
+    "Flatten",
+    "FromCleanMap",
+    "GET",
+    "GlobalMeta",
+    "Graph",
+    "HasLength",
+    "HasSize",
+    "HashAlgorithm",
+    "HashEncoding",
+    "HashFormat",
+    "INVALID",
+    "IPVersion",
+    "Identity",
+    "Indices",
+    "InexactPartial",
+    "Infer",
+    "InferInput",
+    "InferOutput",
+    "InnerTypeOfFunction",
+    "InputTypeOfTuple",
+    "InputTypeOfTupleWithRest",
+    "IntegerSchema",
+    "IpVersion",
+    "IsAny",
+    "IsProp",
+    "Issue",
+    "IssueData",
+    "JSONSchema",
+    "JSONSchemaGenerator",
+    "JSONSchemaGeneratorParams",
+    "JSONSchemaMeta",
+    "JSONType",
+    "JWTAlgorithm",
+    "JsonType",
+    "KeyOf",
+    "KeySchema",
+    "Keys",
+    "KeysArray",
+    "KeysEnum",
+    "Literal",
+    "LiteralArray",
+    "LoosePartial",
+    "MakePartial",
+    "MakeReadonly",
+    "MakeRequired",
+    "Mapped",
+    "Mask",
+    "MaybeAsync",
+    "Measurement",
+    "MergeShapes",
+    "MimeTypes",
+    "NEVER",
+    "NUMBER_FORMAT_RANGES",
+    "NoNever",
+    "NoNeverKeys",
+    "NoUndefined",
+    "NodeRow",
+    "Normalize",
+    "NullSchema",
+    "NumberSchema",
+    "NumberTypes",
+    "Numeric",
+    "OK",
+    "ObjectPair",
+    "ObjectSchema",
+    "Omit",
+    "OmitIndexSignature",
+    "OmitKeys",
+    "Options",
+    "OuterTypeOfFunction",
+    "OutputTypeOfTuple",
+    "OutputTypeOfTupleWithRest",
+    "Params",
+    "ParseContext",
+    "ParseContextInternal",
+    "ParseInput",
+    "ParseParams",
+    "ParsePath",
+    "ParsePathComponent",
+    "ParsePayload",
+    "ParseResult",
+    "ParseReturnType",
+    "ParseStatus",
+    "ParsedTypes",
+    "PassthroughType",
+    "PathSegment",
+    "PreprocessEffect",
+    "Prettify",
+    "Primitive",
+    "PrimitiveArray",
+    "PrimitiveSet",
+    "ProcessParams",
+    "ProcessedCreateParams",
+    "Processor",
+    "PropValues",
+    "Props",
+    "ProtoOf",
+    "RawCreateParams"
+  ],
+  "architectural_patterns": [
+    "TypeScript monorepo with pnpm workspaces",
+    "Vitest test suite colocated and in test directories",
+    "Functional/class-hybrid schema constructors with $ZodType core & classic wrappers",
+    "Immutable method chaining (.refine, .transform, .pipe, .optional, .nullable)",
+    "Standard Schema (~standard) and JSON Schema interoperability"
+  ],
+  "dependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "tsdown": "^0.21.10",
+    "typescript": "~5.5.4",
+    "vite": "^7.3.2",
+    "vitest": "^4.1.5"
+  }
+}
