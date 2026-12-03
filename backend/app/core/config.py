@@ -8,6 +8,9 @@ from pathlib import Path
 from pydantic import BaseModel, model_validator
 
 
+_default_base = Path("/tmp/n01") if os.getenv("VERCEL") else (Path.cwd() / "workspace")
+
+
 class WebSettings(BaseModel):
     app_name: str = "N01 Web Platform"
     environment: str = os.getenv("N01_ENV", "development")
@@ -25,7 +28,7 @@ class WebSettings(BaseModel):
 
     database_url: str = os.getenv(
         "N01_DATABASE_URL",
-        f"sqlite:///{(Path.cwd() / 'workspace' / 'web' / 'n01_web.db').as_posix()}",
+        f"sqlite:///{(_default_base / 'web' / 'n01_web.db').as_posix()}",
     )
     redis_url: str = os.getenv("N01_REDIS_URL", "")
     s3_endpoint: str = os.getenv("N01_S3_ENDPOINT", "")
@@ -33,8 +36,8 @@ class WebSettings(BaseModel):
     s3_secret_key: str = os.getenv("N01_S3_SECRET_KEY", "")
     s3_bucket: str = os.getenv("N01_S3_BUCKET", "n01-artifacts")
 
-    workspaces_root: Path = Path(os.getenv("N01_WORKSPACES_ROOT", str(Path.cwd() / "workspace" / "users"))).resolve()
-    storage_root: Path = Path(os.getenv("N01_STORAGE_ROOT", str(Path.cwd() / "workspace" / "object_storage"))).resolve()
+    workspaces_root: Path = Path(os.getenv("N01_WORKSPACES_ROOT", str(_default_base / "users"))).resolve()
+    storage_root: Path = Path(os.getenv("N01_STORAGE_ROOT", str(_default_base / "object_storage"))).resolve()
 
     max_repos_per_user: int = int(os.getenv("N01_MAX_REPOS_PER_USER", "5"))
     max_concurrent_jobs_per_user: int = int(os.getenv("N01_MAX_CONCURRENT_JOBS_PER_USER", "2"))
@@ -51,4 +54,4 @@ class WebSettings(BaseModel):
 web_settings = WebSettings()
 web_settings.workspaces_root.mkdir(parents=True, exist_ok=True)
 web_settings.storage_root.mkdir(parents=True, exist_ok=True)
-(Path.cwd() / "workspace" / "web").mkdir(parents=True, exist_ok=True)
+(_default_base / "web").mkdir(parents=True, exist_ok=True)
